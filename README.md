@@ -1,6 +1,7 @@
-# If you're here, you already know who I'am
+# Sebastian Chavarry - AI Software Engineer
 
-- I mainly work with Typescript, NextJS, AWS, Python, Java and C#.
-- I like working on hard stuff that pushes me.
-- If I'm not coding, I'm working out or designing product stuff.
+- AWS is cool
+- Typescript and Python for backend
+- React is the only thing I need.
+- Learning Golang
  

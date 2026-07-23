@@ -6,7 +6,7 @@
   <a href="https://www.sebastianchavarry.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
-💼 Currently building multi-agentic systems @ [**Devsu**](https://devsu.com/velx-overview)
+💼 Currently working on agentic credit risk assessment at [Credicorp](https://grupocredicorp.com/)
 
 🧠 Learning: LLMOps, AI Observability, Prompt Engineering, fine-tuning with Unsloth, Azure AI
 

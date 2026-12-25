@@ -31,6 +31,7 @@
 
 ### Certifications
 <a href="https://www.credly.com/badges/12e06d20-f632-4e7f-abad-4b9ccd474e7d/public_url"><img src="https://images.credly.com/images/9de9a2f7-3259-4720-bb74-095563bb1e49/linkedin_thumb_blob" width="180"/></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/SEBASTIANCHAVARRY-8999/4124EEE716DA7944?sharingId=8079DD0CB9DB25B2"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" height="94" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate" title="Microsoft Certified: Azure AI Apps and Agents Developer Associate"/></a>
 
 ### GitHub Stats
 <table align="center">

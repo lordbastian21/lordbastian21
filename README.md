@@ -36,7 +36,7 @@
 ### GitHub Stats
 <table align="center">
   <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sebastianperudev2001&theme=radical" /></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sebastianperudev2001&theme=radical" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lordbastian21&theme=radical" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lordbastian21&theme=radical" /></td>
   </tr>
 </table>
